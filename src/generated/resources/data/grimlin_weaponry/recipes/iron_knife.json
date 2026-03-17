@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "minecraft:stick"
+    },
+    "M": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "   ",
+    " M ",
+    "H  "
+  ],
+  "result": {
+    "item": "grimlin_weaponry:iron_knife"
+  },
+  "show_notification": true
+}

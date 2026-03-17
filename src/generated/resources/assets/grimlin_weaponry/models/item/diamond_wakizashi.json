@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/wakizashi",
+  "textures": {
+    "0": "grimlin_weaponry:item/diamond_wakizashi"
+  }
+}

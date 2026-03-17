@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "sanguinite_ingot",
+  "ingredient": {
+    "item": "grimlin_weaponry:andesite_sanguinite_ore"
+  },
+  "result": "grimlin_weaponry:sanguinite_ingot"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_cauldron_full",
+  "textures": {
+    "content": "grimlin_weaponry:block/abyssal_ichor_still"
+  }
+}

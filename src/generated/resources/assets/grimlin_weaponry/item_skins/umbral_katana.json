@@ -1,0 +1,24 @@
+{
+  "renderer": "grimlin_weaponry:umbral_katana",
+  "trail": {
+    "begin_pos": [
+      0.0,
+      0.0,
+      -0.15
+    ],
+    "color": [
+      146,
+      13,
+      13
+    ],
+    "end_pos": [
+      0.0,
+      0.2,
+      -1.6
+    ],
+    "interpolations": 24,
+    "lifetime": 6,
+    "particle_type": "epicfight:swing_trail",
+    "texture_path": "wom:textures/particle/satsujin/weapon_trail/basic.png"
+  }
+}

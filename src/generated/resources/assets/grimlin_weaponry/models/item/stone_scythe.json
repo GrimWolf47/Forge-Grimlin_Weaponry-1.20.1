@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/scythe",
+  "textures": {
+    "0": "grimlin_weaponry:item/stone_scythe"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+      ],
+      "recipe": {
+        "type": "create:sequenced_assembly",
+        "ingredient": {
+          "item": "grimlin_weaponry:void_acrite_ingot"
+        },
+        "loops": 1,
+        "results": [
+          {
+            "chance": 0.842,
+            "item": "grimlin_weaponry:heated_void_acrite_plate"
+          },
+          {
+            "chance": 0.158,
+            "item": "grimlin_weaponry:void_acrite_ingot"
+          }
+        ],
+        "sequence": [
+          {
+            "type": "create:filling",
+            "ingredients": [
+              {
+                "item": "grimlin_weaponry:heated_void_acrite_ingot"
+              },
+              {
+                "amount": 250,
+                "fluid": "grimlin_weaponry:abyssal_ichor",
+                "nbt": {}
+              }
+            ],
+            "results": [
+              {
+                "item": "grimlin_weaponry:heated_void_acrite_ingot"
+              }
+            ]
+          },
+          {
+            "type": "create:pressing",
+            "ingredients": [
+              {
+                "item": "grimlin_weaponry:heated_void_acrite_ingot"
+              }
+            ],
+            "results": [
+              {
+                "item": "grimlin_weaponry:heated_void_acrite_ingot"
+              }
+            ]
+          },
+          {
+            "type": "create:pressing",
+            "ingredients": [
+              {
+                "item": "grimlin_weaponry:heated_void_acrite_ingot"
+              }
+            ],
+            "results": [
+              {
+                "item": "grimlin_weaponry:heated_void_acrite_ingot"
+              }
+            ]
+          }
+        ],
+        "transitionalItem": {
+          "item": "grimlin_weaponry:heated_void_acrite_ingot"
+        }
+      }
+    }
+  ]
+}

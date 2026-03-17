@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/storm_sword",
+  "textures": {
+    "0": "grimlin_weaponry:item/storm_bringer"
+  }
+}

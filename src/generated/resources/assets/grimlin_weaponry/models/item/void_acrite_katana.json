@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/katana",
+  "textures": {
+    "0": "grimlin_weaponry:item/void_acrite_katana"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "grimlin_weaponry:handle"
+    },
+    "M": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "  M",
+    " M ",
+    "H  "
+  ],
+  "result": {
+    "item": "grimlin_weaponry:iron_katana"
+  },
+  "show_notification": true
+}

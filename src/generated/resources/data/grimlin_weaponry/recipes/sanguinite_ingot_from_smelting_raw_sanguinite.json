@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "sanguinite_ingot",
+  "ingredient": {
+    "item": "grimlin_weaponry:raw_sanguinite"
+  },
+  "result": "grimlin_weaponry:sanguinite_ingot"
+}

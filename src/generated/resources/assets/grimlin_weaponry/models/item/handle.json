@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/handle",
+  "textures": {
+    "0": "grimlin_weaponry:item/handle"
+  }
+}

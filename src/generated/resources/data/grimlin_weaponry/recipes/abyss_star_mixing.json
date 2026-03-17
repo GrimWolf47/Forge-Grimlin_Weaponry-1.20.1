@@ -1,0 +1,27 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+      ],
+      "recipe": {
+        "type": "create:mixing",
+        "heatRequirement": "superheated",
+        "ingredients": [
+          {
+            "item": "grimlin_weaponry:dark_matter"
+          }
+        ],
+        "results": [
+          {
+            "item": "grimlin_weaponry:abyss_star"
+          }
+        ]
+      }
+    }
+  ]
+}

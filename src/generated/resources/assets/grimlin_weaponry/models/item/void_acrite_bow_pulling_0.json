@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/bow_pulling_0",
+  "textures": {
+    "1": "grimlin_weaponry:item/void_acrite_bow_pulling_0"
+  }
+}

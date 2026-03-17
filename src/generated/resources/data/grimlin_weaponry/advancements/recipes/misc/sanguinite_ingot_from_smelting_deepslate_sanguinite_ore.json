@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_deepslate_sanguinite_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "grimlin_weaponry:deepslate_sanguinite_ore"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "grimlin_weaponry:sanguinite_ingot_from_smelting_deepslate_sanguinite_ore"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_deepslate_sanguinite_ore",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "grimlin_weaponry:sanguinite_ingot_from_smelting_deepslate_sanguinite_ore"
+    ]
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,48 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+      ],
+      "recipe": {
+        "type": "create:mixing",
+        "heatRequirement": "superheated",
+        "ingredients": [
+          {
+            "item": "grimlin_weaponry:abyss_star"
+          },
+          {
+            "item": "minecraft:end_crystal"
+          },
+          {
+            "item": "grimlin_weaponry:dark_matter"
+          },
+          {
+            "item": "minecraft:dragon_breath"
+          },
+          {
+            "item": "minecraft:echo_shard"
+          },
+          {
+            "amount": 1000,
+            "fluid": "minecraft:lava",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "minecraft:glass_bottle"
+          },
+          {
+            "amount": 1000,
+            "fluid": "grimlin_weaponry:abyssal_ichor"
+          }
+        ]
+      }
+    }
+  ]
+}

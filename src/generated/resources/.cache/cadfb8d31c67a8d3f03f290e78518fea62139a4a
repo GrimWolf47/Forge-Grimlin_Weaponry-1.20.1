@@ -1,0 +1,5 @@
+// 1.20.1	2026-03-15T04:55:56.4545263	Tags for minecraft:block mod id grimlin_weaponry
+73bb32401ede895bdcce8730127d05891c21398e data/forge/tags/blocks/needs_netherite_tool.json
+5ffd3e94527c730e2a21755a39c664fd8592248e data/forge/tags/blocks/ores.json
+0436fc6182750bc7932bf155d9d3afc667aea1a7 data/minecraft/tags/blocks/mineable/pickaxe.json
+efff7cce548264fa99722c49fd9265b2f92ddf06 data/minecraft/tags/blocks/needs_iron_tool.json

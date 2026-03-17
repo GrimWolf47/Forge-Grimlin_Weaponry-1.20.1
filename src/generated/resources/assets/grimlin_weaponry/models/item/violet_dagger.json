@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/zarall_wakizashi",
+  "textures": {
+    "0": "grimlin_weaponry:item/violet_reaver"
+  }
+}

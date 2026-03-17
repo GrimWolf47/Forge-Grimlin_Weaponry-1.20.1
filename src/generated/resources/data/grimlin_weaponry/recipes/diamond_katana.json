@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "grimlin_weaponry:handle"
+    },
+    "M": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "pattern": [
+    "  M",
+    " M ",
+    "H  "
+  ],
+  "result": {
+    "item": "grimlin_weaponry:diamond_katana"
+  },
+  "show_notification": true
+}

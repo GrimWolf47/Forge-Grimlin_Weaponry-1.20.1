@@ -1,0 +1,31 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+      ],
+      "recipe": {
+        "type": "create:filling",
+        "ingredients": [
+          {
+            "item": "grimlin_weaponry:heated_void_acrite_ingot"
+          },
+          {
+            "amount": 1000,
+            "fluid": "minecraft:water",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "grimlin_weaponry:void_acrite_ingot"
+          }
+        ]
+      }
+    }
+  ]
+}

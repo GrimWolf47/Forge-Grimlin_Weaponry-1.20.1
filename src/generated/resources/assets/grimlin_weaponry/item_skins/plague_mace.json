@@ -1,0 +1,23 @@
+{
+  "trail": {
+    "begin_pos": [
+      0.0,
+      0.0,
+      -0.4
+    ],
+    "color": [
+      0,
+      50,
+      13
+    ],
+    "end_pos": [
+      0.0,
+      0.0,
+      -2.6
+    ],
+    "interpolations": 24,
+    "lifetime": 6,
+    "particle_type": "epicfight:swing_trail",
+    "texture_path": "wom:textures/particle/torment/weapon_trail/basic.png"
+  }
+}

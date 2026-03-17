@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "grimlin_weaponry:handle"
+    },
+    "M": {
+      "item": "minecraft:gold_ingot"
+    },
+    "N": {
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "pattern": [
+    " NM",
+    " MH",
+    "  H"
+  ],
+  "result": {
+    "item": "grimlin_weaponry:gold_halberd"
+  },
+  "show_notification": true
+}

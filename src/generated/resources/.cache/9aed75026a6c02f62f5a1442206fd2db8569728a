@@ -1,0 +1,17 @@
+// 1.20.1	2026-03-16T23:14:01.6087243	Tags for minecraft:item mod id grimlin_weaponry
+2a06bc15197958b3a7dfe3ef427250496d48d7b9 data/forge/tags/items/ingots/sanguinite.json
+bd84098fecb3bc5ba70a86113b12e37bdc60a0fe data/forge/tags/items/ingots/void_acrite.json
+bb0901813d4f3761fa00fcc52b5e0d057c98befc data/forge/tags/items/tools/axes.json
+351598b478df822b82475e34ca77d9971f6d209c data/forge/tags/items/tools/claymores.json
+35da3da3a586fcd7208f08765426149bdd3def07 data/forge/tags/items/tools/halberds.json
+1255203127796baefe04b31136d148e0f5252930 data/forge/tags/items/tools/katanas.json
+562573e8339359c690992a317f91f0cce9721f92 data/forge/tags/items/tools/knives.json
+d6886c6239de5eec6627db2cc6d54bb7d04c13d2 data/forge/tags/items/tools/maces.json
+35da3da3a586fcd7208f08765426149bdd3def07 data/forge/tags/items/tools/polearms.json
+df36a4debfc307df0d8b05f2a0eead55121ffb22 data/forge/tags/items/tools/scythes.json
+a39083d84f62fe47ca34cb8e79378ead4390476c data/forge/tags/items/tools/spears.json
+081090ecdbd5d8c747fbcb68531f13b0ac01ba48 data/forge/tags/items/tools/swords.json
+44383385e8e5fcde88135ce4ca68fe438149a94f data/forge/tags/items/tools/wakizashis.json
+bb0901813d4f3761fa00fcc52b5e0d057c98befc data/minecraft/tags/items/axes.json
+399132b5e799604987a867f47342983f283ff512 data/minecraft/tags/items/piglin_loved.json
+081090ecdbd5d8c747fbcb68531f13b0ac01ba48 data/minecraft/tags/items/swords.json

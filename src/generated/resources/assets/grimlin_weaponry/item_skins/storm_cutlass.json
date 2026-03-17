@@ -1,0 +1,23 @@
+{
+  "trail": {
+    "begin_pos": [
+      0.0,
+      0.0,
+      -0.15
+    ],
+    "color": [
+      0,
+      6,
+      172
+    ],
+    "end_pos": [
+      0.0,
+      0.2,
+      -1.6
+    ],
+    "interpolations": 16,
+    "lifetime": 8,
+    "particle_type": "epicfight:swing_trail",
+    "texture_path": "wom:textures/particle/moonless/weapon_trail/basic.png"
+  }
+}

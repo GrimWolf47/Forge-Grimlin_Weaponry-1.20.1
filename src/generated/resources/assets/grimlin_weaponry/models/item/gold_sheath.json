@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/sheath",
+  "textures": {
+    "2": "grimlin_weaponry:item/gold_sheath"
+  }
+}

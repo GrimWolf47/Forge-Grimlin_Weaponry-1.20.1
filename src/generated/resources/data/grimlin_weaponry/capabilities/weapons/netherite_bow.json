@@ -1,0 +1,8 @@
+{
+  "type": "epicfight:bow",
+  "attributes": {
+    "common": {
+      "max_strikes": 1.0
+    }
+  }
+}

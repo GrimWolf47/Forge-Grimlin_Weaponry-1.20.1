@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/bow_pulling_2",
+  "textures": {
+    "3": "grimlin_weaponry:item/iron_bow_pulling_2"
+  }
+}

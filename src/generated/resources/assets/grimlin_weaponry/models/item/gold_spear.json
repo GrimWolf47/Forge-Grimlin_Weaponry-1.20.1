@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/spear",
+  "textures": {
+    "0": "grimlin_weaponry:item/gold_spear"
+  }
+}

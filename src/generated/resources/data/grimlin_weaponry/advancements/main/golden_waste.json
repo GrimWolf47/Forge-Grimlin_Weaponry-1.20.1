@@ -1,0 +1,45 @@
+{
+  "criteria": {
+    "has_golden_weapon": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "grimlin_weaponry:gold_claymore",
+              "grimlin_weaponry:gold_scythe",
+              "grimlin_weaponry:gold_spear",
+              "grimlin_weaponry:gold_sword",
+              "grimlin_weaponry:gold_mace",
+              "grimlin_weaponry:gold_katana",
+              "grimlin_weaponry:gold_wakizashi",
+              "grimlin_weaponry:gold_bow"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "text": "A weapon that breaks in ten hits? At least the Piglins think it's pretty."
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "item": "grimlin_weaponry:gold_claymore",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "text": "Why?"
+    }
+  },
+  "requirements": [
+    [
+      "has_golden_weapon"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

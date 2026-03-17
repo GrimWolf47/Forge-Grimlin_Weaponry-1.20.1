@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "grimlin_weaponry:item/heated_void_acrite_plate"
+  }
+}

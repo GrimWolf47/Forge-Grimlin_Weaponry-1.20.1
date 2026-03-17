@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "grimlin_weaponry:item/sanguinite_smithing_template"
+  }
+}

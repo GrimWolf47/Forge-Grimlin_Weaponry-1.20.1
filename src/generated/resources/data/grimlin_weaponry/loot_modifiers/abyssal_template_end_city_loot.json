@@ -1,0 +1,14 @@
+{
+  "type": "grimlin_weaponry:add_item",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/end_city_treasure"
+    },
+    {
+      "chance": 0.25,
+      "condition": "minecraft:random_chance"
+    }
+  ],
+  "item": "grimlin_weaponry:abyssal_smithing_template"
+}

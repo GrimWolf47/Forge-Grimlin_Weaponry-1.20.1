@@ -1,0 +1,32 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+      ],
+      "recipe": {
+        "type": "create:mixing",
+        "heatRequirement": "superheated",
+        "ingredients": [
+          {
+            "item": "grimlin_weaponry:crushed_netherite_scrap"
+          },
+          {
+            "amount": 500,
+            "fluid": "grimlin_weaponry:abyssal_ichor",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "grimlin_weaponry:raw_void_acrite"
+          }
+        ]
+      }
+    }
+  ]
+}

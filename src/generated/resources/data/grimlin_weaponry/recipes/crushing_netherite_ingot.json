@@ -1,0 +1,36 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+      ],
+      "recipe": {
+        "type": "create:crushing",
+        "ingredients": [
+          {
+            "item": "minecraft:netherite_ingot"
+          }
+        ],
+        "processingTime": 400,
+        "results": [
+          {
+            "chance": 0.6,
+            "item": "grimlin_weaponry:crushed_netherite_scrap"
+          },
+          {
+            "chance": 0.15,
+            "item": "minecraft:netherite_scrap"
+          },
+          {
+            "chance": 0.1,
+            "item": "grimlin_weaponry:crushed_netherite_scrap"
+          }
+        ]
+      }
+    }
+  ]
+}

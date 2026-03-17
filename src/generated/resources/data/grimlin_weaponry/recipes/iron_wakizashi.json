@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "grimlin_weaponry:handle"
+    },
+    "M": {
+      "item": "minecraft:iron_ingot"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "pattern": [
+    "  N",
+    " M ",
+    "H  "
+  ],
+  "result": {
+    "item": "grimlin_weaponry:iron_wakizashi"
+  },
+  "show_notification": true
+}

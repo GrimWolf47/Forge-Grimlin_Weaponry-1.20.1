@@ -1,0 +1,6 @@
+// 1.20.1	2026-03-14T06:12:37.5656443	Tags for minecraft:damage_type mod id grimlin_weaponry
+9ff56e235e7065b0238524bb0eadefcf071acada data/minecraft/tags/damage_type/avoids_guardian_thorns.json
+cfdb089e6a28fdc38766802c3416ede525c8ba76 data/minecraft/tags/damage_type/bypasses_armor.json
+90e324c74546b93fb94f1ce3e8ad9bafa91bcf51 data/minecraft/tags/damage_type/bypasses_enchantments.json
+7dda0cb5e9552c7fd8c74c4d9c97e56ecd875aa4 data/minecraft/tags/damage_type/bypasses_invulnerability.json
+90e324c74546b93fb94f1ce3e8ad9bafa91bcf51 data/minecraft/tags/damage_type/bypasses_resistance.json

@@ -1,0 +1,49 @@
+
+modLoader="javafml"
+
+loaderVersion="${loader_version_range}"
+
+license="${mod_license}"
+
+[[mods]]
+
+modId="grimlin_weaponry"
+
+version="${mod_version}"
+
+displayName="${mod_name}"
+
+authors="${mod_authors}"
+
+description='''${mod_description}'''
+
+[[dependencies.grimlin_weaponry]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.grimlin_weaponry]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.grimlin_weaponry]]
+    modId="epicfight"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.grimlin_weaponry]]
+modId="rats"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.grimlin_weaponry]]
+modId="create"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

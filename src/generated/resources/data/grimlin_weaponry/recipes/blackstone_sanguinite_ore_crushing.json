@@ -1,0 +1,39 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+      ],
+      "recipe": {
+        "type": "create:crushing",
+        "ingredients": [
+          {
+            "item": "grimlin_weaponry:blackstone_sanguinite_ore"
+          }
+        ],
+        "processingTime": 250,
+        "results": [
+          {
+            "item": "grimlin_weaponry:raw_sanguinite"
+          },
+          {
+            "chance": 0.75,
+            "item": "grimlin_weaponry:raw_sanguinite"
+          },
+          {
+            "chance": 0.75,
+            "item": "create:experience_nugget"
+          },
+          {
+            "chance": 0.12,
+            "item": "minecraft:blackstone"
+          }
+        ]
+      }
+    }
+  ]
+}

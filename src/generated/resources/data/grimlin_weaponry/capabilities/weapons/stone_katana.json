@@ -1,0 +1,9 @@
+{
+  "type": "epicfight:uchigatana",
+  "attributes": {
+    "common": {
+      "impact": 0.7,
+      "max_strikes": 1.0
+    }
+  }
+}

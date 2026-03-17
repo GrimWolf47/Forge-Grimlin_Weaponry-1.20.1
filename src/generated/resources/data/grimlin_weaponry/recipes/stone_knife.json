@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "minecraft:stick"
+    },
+    "M": {
+      "item": "minecraft:cobblestone"
+    }
+  },
+  "pattern": [
+    "   ",
+    " M ",
+    "H  "
+  ],
+  "result": {
+    "item": "grimlin_weaponry:stone_knife"
+  },
+  "show_notification": true
+}

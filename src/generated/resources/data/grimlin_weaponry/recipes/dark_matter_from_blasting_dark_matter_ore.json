@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "dark_matter",
+  "ingredient": {
+    "item": "grimlin_weaponry:dark_matter_ore"
+  },
+  "result": "grimlin_weaponry:dark_matter"
+}

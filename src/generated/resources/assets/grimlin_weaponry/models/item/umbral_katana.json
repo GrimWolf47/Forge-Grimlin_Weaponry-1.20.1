@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/zarall_katana",
+  "textures": {
+    "0": "grimlin_weaponry:item/umbral_katana"
+  }
+}

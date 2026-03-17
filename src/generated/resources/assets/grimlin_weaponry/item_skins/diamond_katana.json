@@ -1,0 +1,24 @@
+{
+  "renderer": "grimlin_weaponry:diamond_katana",
+  "trail": {
+    "begin_pos": [
+      0.0,
+      0.0,
+      -0.15
+    ],
+    "color": [
+      51,
+      235,
+      203
+    ],
+    "end_pos": [
+      0.0,
+      0.2,
+      -1.6
+    ],
+    "interpolations": 4,
+    "lifetime": 4,
+    "particle_type": "epicfight:swing_trail",
+    "texture_path": "epicfight:textures/particle/swing_trail.png"
+  }
+}

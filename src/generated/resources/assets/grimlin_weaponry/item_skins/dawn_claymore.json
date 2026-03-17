@@ -1,0 +1,23 @@
+{
+  "trail": {
+    "begin_pos": [
+      0.0,
+      0.0,
+      -0.4
+    ],
+    "color": [
+      119,
+      9,
+      9
+    ],
+    "end_pos": [
+      0.0,
+      0.0,
+      -2.6
+    ],
+    "interpolations": 12,
+    "lifetime": 6,
+    "particle_type": "epicfight:swing_trail",
+    "texture_path": "wom:textures/particle/solar/weapon_trail/basic.png"
+  }
+}

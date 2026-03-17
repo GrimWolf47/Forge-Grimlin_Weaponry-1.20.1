@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "grimlin_weaponry:sanguinite_ingot"
+  },
+  "base": {
+    "item": "grimlin_weaponry:iron_katana"
+  },
+  "result": {
+    "item": "grimlin_weaponry:sanguinite_katana"
+  },
+  "template": {
+    "item": "grimlin_weaponry:sanguinite_smithing_template"
+  }
+}

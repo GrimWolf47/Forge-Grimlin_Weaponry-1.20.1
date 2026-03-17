@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_template_sanguinite": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "grimlin_weaponry:sanguinite_smithing_template"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "grimlin_weaponry:sanguinite_katana_smithing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_template_sanguinite",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "grimlin_weaponry:sanguinite_katana_smithing"
+    ]
+  },
+  "sends_telemetry_event": false
+}

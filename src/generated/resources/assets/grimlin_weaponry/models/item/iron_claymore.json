@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/claymore",
+  "textures": {
+    "0": "grimlin_weaponry:item/iron_claymore"
+  }
+}

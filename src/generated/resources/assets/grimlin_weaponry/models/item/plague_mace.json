@@ -1,0 +1,6 @@
+{
+  "parent": "grimlin_weaponry:custom/plague_bringer",
+  "textures": {
+    "1": "grimlin_weaponry:item/plague_bringer"
+  }
+}

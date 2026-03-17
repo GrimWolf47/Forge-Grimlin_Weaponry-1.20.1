@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": {
+      "item": "grimlin_weaponry:handle"
+    },
+    "M": {
+      "item": "minecraft:cobblestone"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "pattern": [
+    "  M",
+    "NM ",
+    "HN "
+  ],
+  "result": {
+    "item": "grimlin_weaponry:stone_sword"
+  },
+  "show_notification": true
+}

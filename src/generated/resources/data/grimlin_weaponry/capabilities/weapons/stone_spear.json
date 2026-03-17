@@ -1,0 +1,9 @@
+{
+  "type": "epicfight:trident",
+  "attributes": {
+    "common": {
+      "impact": 1.9,
+      "max_strikes": 3.0
+    }
+  }
+}

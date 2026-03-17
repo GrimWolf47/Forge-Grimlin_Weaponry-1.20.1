@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "grimlin_weaponry:void_acrite_ingot"
+  },
+  "base": {
+    "item": "grimlin_weaponry:netherite_sword"
+  },
+  "result": {
+    "item": "grimlin_weaponry:void_acrite_sword"
+  },
+  "template": {
+    "item": "grimlin_weaponry:abyssal_smithing_template"
+  }
+}

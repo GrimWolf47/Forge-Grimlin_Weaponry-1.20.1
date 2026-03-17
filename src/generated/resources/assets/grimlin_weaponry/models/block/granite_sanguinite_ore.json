@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "grimlin_weaponry:block/granite_sanguinite_ore"
+  }
+}

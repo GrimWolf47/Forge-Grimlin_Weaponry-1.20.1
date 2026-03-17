@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "grimlin_weaponry:abyssal_ichor",
+      "required": false
+    },
+    {
+      "id": "grimlin_weaponry:dash_rejection",
+      "required": false
+    },
+    {
+      "id": "grimlin_weaponry:solar_fire",
+      "required": false
+    }
+  ]
+}
